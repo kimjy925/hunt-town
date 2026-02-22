@@ -9,14 +9,14 @@
   "author": "sebayaki",
   "license": "BSD-3-Clause",
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox-viem": "^3.0.0",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.2",
     "hardhat": "^2.22.6",
     "hardhat-chai-matchers-viem": "^2.0.8"
   },
   "dependencies": {
-    "@openzeppelin/contracts": "^5.0.2",
+    "@openzeppelin/contracts": "^5.4.0",
     "dotenv": "^16.4.5",
     "keccak256": "^1.0.6",
-    "merkletreejs": "^0.3.11"
+    "merkletreejs": "^0.6.0"
   }
 }
